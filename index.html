@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- Metadatos de la página -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tecnologias web - HTML5 Semántico</title>
+
+    <!-- Cargar la hoja de estilos de Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Cargar los iconos de Bootstrap -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+</head>
+<body class="bg-light">
+
+    <!-- Barra de Navegación (Menú) -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
+        <div class="container">
+            <!-- Enlace de la marca del sitio -->
+            <a class="navbar-brand fw-bold" href="index.html text-primary">Tecnologias<span class="text-primary">Web</span></a>
+            <!-- Botón para la vista móvil de la barra de navegación -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <!-- Elementos de la barra de navegación -->
+                <ul class="navbar-nav ms-auto gap-3">
+                    <li class="nav-item"><a class="nav-link active fw-bold" href="index.html">HTML5</a></li>
+                    <li class="nav-item"><a class="nav-link" href="css.html">CSS</a></li>
+                    <li class="nav-item"><a class="nav-link" href="js.html">JAVASCRIPT</a></li>
+                    <li class="nav-item"><a class="btn btn-primary rounded-pill px-4" href="comparativa.html">COMPARATIVA</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Sección Hero con el Slider (Carousel) -->
+    <header id="headerCarousel" class="carousel slide" data-bs-ride="carousel">
+        <!-- Indicadores del carousel -->
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#headerCarousel" data-bs-slide-to="0" class="active"></button>
+            <button type="button" data-bs-target="#headerCarousel" data-bs-slide-to="1"></button>
+            <button type="button" data-bs-target="#headerCarousel" data-bs-slide-to="2"></button>
+        </div>
+        
+        <!-- Contenido del carousel -->
+        <div class="carousel-inner">
+            <!-- Primera diapositiva para HTML -->
+            <div class="carousel-item active">
+                <div class="text-center py-5" style="background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('imagenes/html5.jpg') no-repeat center center; background-size: cover; min-height: 400px; display: flex; align-items: center;">
+                    <div class="container text-white">
+                        <h1 class="display-3 fw-bold">HTML5</h1>
+                        <p class="lead">El lenguaje estándar para estructurar contenido en la web.</p>
+                        <button class="btn btn-outline-light btn-lg px-5 fw-bold">Descargar Manual</button>
+                    </div>
+                </div>
+            </div>
+            <!-- Segunda diapositiva para CSS -->
+            <div class="carousel-item">
+                <div class="text-center py-5" style="background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('imagenes/css.jpg') no-repeat center center; background-size: cover; min-height: 400px; display: flex; align-items: center;">
+                    <div class="container text-white">
+                        <h1 class="display-3 fw-bold">CSS</h1>
+                        <p class="lead">Estilo, color y diseño para tus documentos HTML.</p>
+                        <a href="css.html" class="btn btn-outline-light btn-lg px-5 fw-bold">Ver Galería</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Tercera diapositiva para JavaScript -->
+            <div class="carousel-item">
+                <div class="text-center py-5" style="background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('imagenes/js.jpg') no-repeat center center; background-size: cover; min-height: 400px; display: flex; align-items: center;">
+                    <div class="container text-white">
+                        <h1 class="display-3 fw-bold">JavaScript</h1>
+                        <p class="lead">Añade interactividad y lógica dinámica a tus sitios.</p>
+                        <a href="js.html" class="btn btn-outline-light btn-lg px-5 fw-bold">Ver Consola</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Controles para el carousel (anterior y siguiente) -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#headerCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#headerCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+    </header>
+
+    <!-- Sección de tarjetas con información adicional -->
+    <section class="container py-5">
+        <div class="row g-4 text-center mt-n5">
+            
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm border-0 p-4 rounded-4 position-relative">
+                    <i class="bi bi-diagram-3 feature-icon text-primary display-4 mb-3"></i>
+                    <h4 class="fw-bold">Nodos del DOM</h4>
+                    <p class="text-muted">Cada etiqueta HTML se convierte en un objeto que JavaScript puede manipular dinámicamente.</p>
+                    
+                    <div class="mt-auto">
+                        <button class="btn btn-outline-primary w-100 rounded-pill border-2 fw-bold shadow-sm">
+                            Explorar Nodos
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm border-0 p-4 rounded-4">
+                    <i class="bi bi-shield-check feature-icon text-success display-4 mb-3"></i>
+                    <h4 class="fw-bold">Accesibilidad</h4>
+                    <p class="text-muted">El uso de roles ARIA asegura que la web sea inclusiva para lectores de pantalla y asistentes.</p>
+                    
+                    <div class="mt-auto">
+                        <button class="btn btn-success w-100 rounded-pill fw-bold shadow">
+                            Ver Accesibilidad
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm border-0 p-4 rounded-4">
+                    <i class="bi bi-google feature-icon text-danger display-4 mb-3"></i>
+                    <h4 class="fw-bold">SEO Orgánico</h4>
+                    <p class="text-muted">Las etiquetas semánticas permiten a los motores de búsqueda indexar el contenido con precisión.</p>
+                    
+                    <div class="mt-auto">
+                        <button class="btn btn-danger w-100 rounded-pill fw-bold shadow-sm">
+                            Analizar SEO
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Sección principal con el contenido de HTML5 -->
+    <main class="container py-5">
+        <div class="row g-5">
+            <div class="col-lg-7">
+                <h2 class="fw-bold mb-4 border-start border-primary border-5 ps-3">¿Por qué HTML5 es el estándar?</h2>
+                <p>A diferencia de versiones anteriores, HTML5 introdujo APIs nativas que eliminan la necesidad de plugins externos para video, audio y gráficos vectoriales.</p>
+                
+                <div class="accordion accordion-flush border rounded-4 overflow-hidden mt-4" id="htmlInfo">
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button fw-bold" data-bs-toggle="collapse" data-bs-target="#acc1">Etiquetas de Nueva Generación</button>
+                        </h2>
+                        <div id="acc1" class="accordion-collapse collapse show">
+                            <div class="accordion-body">
+                                <code>&lt;main&gt;</code>, <code>&lt;header&gt;</code>, <code>&lt;footer&gt;</code>, <code>&lt;nav&gt;</code> y <code>&lt;article&gt;</code> definen áreas clave del documento.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-5">
+                <div class="card bg-white p-5 shadow rounded-5 border-0">
+                    <h4 class="fw-bold mb-4">Solicitar Auditoría SEO</h4>
+                    <form>
+                        <div class="mb-3"><input type="text" class="form-control bg-light" placeholder="Tu Nombre"></div>
+                        <div class="mb-3"><input type="email" class="form-control bg-light" placeholder="Tu Email"></div>
+                        <div class="mb-3"><select class="form-select bg-light"><option>Analizar Estructura</option><option>Validar Accesibilidad</option></select></div>
+                        <button class="btn btn-dark w-100 py-3 fw-bold rounded-pill shadow">ENVIAR CONSULTA</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white pt-5 pb-4 mt-5">
+        <div class="container text-center text-md-start">
+            <div class="row text-center text-md-start">
+                <div class="col-md-3 col-lg-3 col-xl-3 mx-auto mt-3">
+                    <h5 class="text-uppercase mb-4 fw-bold text-primary">
+                        <i class="bi bi-mortarboard-fill me-2"></i>Tecnologias Web
+                    </h5>
+                    <p class="small text-secondary">
+                        "Las Tecnologías Web incluyen HTML, CSS y JavaScript, que son esenciales para crear sitios web interactivos y bien estructurados. Estas herramientas permiten diseñar, desarrollar y optimizar experiencias web dinámicas y accesibles para todo tipo de dispositivos."
+                    </p>
+                </div>
+
+                <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mt-3">
+                    <h5 class="text-uppercase mb-4 fw-bold text-primary">Navegación</h5>
+                    <p><a href="index.html" class="text-white text-decoration-none small">HTML5</a></p>
+                    <p><a href="css.html" class="text-white text-decoration-none small">CSS</a></p>
+                    <p><a href="js.html" class="text-white text-decoration-none small">JavaScript</a></p>
+                    <p><a href="comparativa.html" class="text-white text-decoration-none small">Guía Técnica</a></p>
+                </div>
+
+                <div class="col-md-3 col-lg-2 col-xl-2 mx-auto mt-3">
+                    <h5 class="text-uppercase mb-4 fw-bold text-primary">Recursos</h5>
+                    <p><i class="bi bi-file-earmark-pdf me-2"></i><span class="small">Manuales PDF</span></p>
+                    <p><i class="bi bi-folder-symlink me-2"></i><span class="small">Imágenes Locales</span></p>
+                    <p><i class="bi bi-github me-2"></i><span class="small">Repositorio</span></p>
+                </div>
+
+                <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mt-3">
+                    <h5 class="text-uppercase mb-4 fw-bold text-primary">Contacto</h5>
+                    <p class="small"><i class="bi bi-house-door-fill me-2"></i> Andres T.</p>
+                    <p class="small"><i class="bi bi-envelope-fill me-2"></i> aotintin@utpl.edu.ec</p>
+                    <p class="small"><i class="bi bi-telephone-fill me-2"></i> +593987729076</p>
+                </div>
+            </div>
+
+            <hr class="mb-4 mt-5 border-secondary">
+            <div class="row align-items-center">
+                <div class="col-md-7 col-lg-8">
+                    <p class="small text-secondary">
+                        Copyright &copy; 2026 Todos los derechos reservados por: 
+                        <a href="#" class="text-primary text-decoration-none fw-bold">Tecnologias Web</a>
+                    </p>
+                </div>
+                <div class="col-md-5 col-lg-4">
+                    <div class="text-center text-md-end">
+                        <ul class="list-unstyled list-inline">
+                            <li class="list-inline-item">
+                                <a href="https://www.facebook.com/login" class="btn-floating btn-sm text-white" style="font-size: 23px;">
+                                    <i class="bi bi-facebook"></i>
+                                </a>
+                            </li>
+                            <li class="list-inline-item">
+                                <a href="https://twitter.com/login" class="btn-floating btn-sm text-white" style="font-size: 23px;">
+                                    <i class="bi bi-twitter"></i>
+                                </a>
+                            </li>
+                            <li class="list-inline-item">
+                                <a href="https://www.linkedin.com/login" class="btn-floating btn-sm text-white" style="font-size: 23px;">
+                                    <i class="bi bi-linkedin"></i>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script de Bootstrap -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- Metadatos de la página -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tecnologias Web - Comparativa</title>
+
+    <!-- Cargar la hoja de estilos de Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Cargar los iconos de Bootstrap -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+</head>
+<body class="bg-light">
+
+    <!-- Barra de Navegación (Menú) -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
+        <div class="container">
+            <!-- Enlace de la marca del sitio -->
+            <a class="navbar-brand fw-bold" href="index.html">Tecnologias<span class="text-primary">Web</span></a>
+            <!-- Botón para la vista móvil de la barra de navegación -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <!-- Elementos de la barra de navegación -->
+                <ul class="navbar-nav ms-auto gap-3">
+                    <li class="nav-item"><a class="nav-link" href="index.html">HTML5</a></li>
+                    <li class="nav-item"><a class="nav-link" href="css.html">CSS</a></li>
+                    <li class="nav-item"><a class="nav-link" href="js.html">JAVASCRIPT</a></li>
+                    <li class="nav-item"><a class="btn btn-primary rounded-pill px-4 active fw-bold" href="comparativa.html">COMPARATIVA</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Sección Hero con el Slider (Carousel) -->
+    <header class="hero-section text-center" style="background: url('imagenes/guiaTecnica.jpg') no-repeat center center; background-size: cover;">
+        <div class="container bg-dark bg-opacity-50 p-5">
+            <h1 class="display-3 fw-bold text-white">Guia Tecnica</h1>
+            <p class="lead mb-5 text-light">Compara las tecnologías clave y traza tu ruta de aprendizaje para el 2026.</p>
+        </div>
+    </header>
+
+    <!-- Sección de Comparativa -->
+    <main class="container py-5 table-container">
+        <!-- Tarjeta de comparación -->
+        <div class="card shadow-lg border-0 rounded-4 overflow-hidden">
+            <div class="card-header bg-white p-4">
+                <h3 class="fw-bold mb-0"><i class="bi bi-layout-three-columns me-2 text-primary"></i>Comparativa</h3>
+            </div>
+            <div class="table-responsive">
+                <!-- Tabla con la comparativa de tecnologías -->
+                <table class="table table-hover align-middle mb-0">
+                    <thead class="table-light">
+                        <tr class="py-3">
+                            <th class="ps-4 py-3">Tecnología</th>
+                            <th>Función Principal</th>
+                            <th>Dificultad</th>
+                            <th>Salida Laboral</th>
+                            <th class="pe-4">Estatus 2026</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- Fila de HTML -->
+                        <tr>
+                            <td class="ps-4 fw-bold">HTML5</td>
+                            <td>Estructura y Semántica</td>
+                            <td><span class="badge bg-success rounded-pill">Baja</span></td>
+                            <td>Alta (Maquetador)</td>
+                            <td class="pe-4"><i class="bi bi-check-circle-fill text-success"></i> Estándar</td>
+                        </tr>
+                        <!-- Fila de CSS -->
+                        <tr>
+                            <td class="ps-4 fw-bold">CSS</td>
+                            <td>Estilo y Animación</td>
+                            <td><span class="badge bg-info rounded-pill">Media</span></td>
+                            <td>Muy Alta (UX/UI)</td>
+                            <td class="pe-4"><i class="bi bi-check-circle-fill text-success"></i> Estándar</td>
+                        </tr>
+                        <!-- Fila de JavaScript -->
+                        <tr>
+                            <td class="ps-4 fw-bold">JavaScript</td>
+                            <td>Lógica e Interactividad</td>
+                            <td><span class="badge bg-warning text-dark rounded-pill">Alta</span></td>
+                            <td>Excelente (Fullstack)</td>
+                            <td class="pe-4"><i class="bi bi-star-fill text-warning"></i> Líder</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- Sección de tarjetas adicionales con información -->
+        <div class="row g-4 text-center mt-5">
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm border-0 p-4 rounded-4">
+                    <i class="bi bi-journal-text feature-icon text-primary mb-3" style="font-size: 2.5rem;"></i>
+                    <h5 class="fw-bold">Documentación</h5>
+                    <p class="small text-muted">Accede a las guías oficiales de la W3C referenciadas en tu sistema.</p>
+                    
+                    <div class="mt-auto">
+                        <button class="btn btn-outline-primary w-100 rounded-pill fw-bold shadow-sm py-2">
+                            LEER GUÍA
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm border-0 p-4 rounded-4">
+                    <i class="bi bi-laptop feature-icon text-success mb-3" style="font-size: 2.5rem;"></i>
+                    <h5 class="fw-bold">Proyectos Locales</h5>
+                    <p class="small text-muted">Todo el contenido está optimizado para cargar desde tu computadora.</p>
+                    
+                    <div class="mt-auto">
+                        <button class="btn btn-success w-100 rounded-pill fw-bold shadow-sm py-2">
+                            ABRIR REPOSITORIO
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm border-0 p-4 rounded-4">
+                    <i class="bi bi-cloud-download feature-icon text-danger mb-3" style="font-size: 2.5rem;"></i>
+                    <h5 class="fw-bold">Recursos PDF</h5>
+                    <p class="small text-muted">Descarga las hojas de trucos (Cheatsheets) de cada lenguaje.</p>
+                    
+                    <div class="mt-auto">
+                        <button class="btn btn-danger w-100 rounded-pill fw-bold shadow py-2">
+                            DESCARGAR
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Sección de consulta -->
+        <div class="row mt-5">
+            <div class="col-lg-8 offset-lg-2">
+                <div class="card bg-dark text-white p-5 rounded-5 border-0 shadow-lg">
+                    <div class="row align-items-center">
+                        <div class="col-md-6">
+                            <h2 class="fw-bold mb-3">¿Dudas Técnicas?</h2>
+                            <p class="opacity-75">Envía tus preguntas sobre compatibilidad y estándares web.</p>
+                        </div>
+                        <div class="col-md-6">
+                            <form>
+                                <div class="mb-3">
+                                    <input type="email" class="form-control bg-secondary border-0 text-white" placeholder="Tu Email">
+                                </div>
+                                <button class="btn btn-primary w-100 py-2 fw-bold rounded-pill">ENVIAR CONSULTA</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white pt-5 pb-4 mt-5">
+        <div class="container text-center text-md-start">
+            <div class="row text-center text-md-start">
+                <div class="col-md-3 col-lg-3 col-xl-3 mx-auto mt-3">
+                    <h5 class="text-uppercase mb-4 fw-bold text-primary">
+                        <i class="bi bi-mortarboard-fill me-2"></i>Tecnologias Web
+                    </h5>
+                    <p class="small text-secondary">
+                        "Las Tecnologías Web incluyen HTML, CSS y JavaScript, que son esenciales para crear sitios web interactivos y bien estructurados. Estas herramientas permiten diseñar, desarrollar y optimizar experiencias web dinámicas y accesibles para todo tipo de dispositivos."
+                    </p>
+                </div>
+
+                <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mt-3">
+                    <h5 class="text-uppercase mb-4 fw-bold text-primary">Navegación</h5>
+                    <p><a href="index.html" class="text-white text-decoration-none small">HTML5</a></p>
+                    <p><a href="css.html" class="text-white text-decoration-none small">CSS</a></p>
+                    <p><a href="js.html" class="text-white text-decoration-none small">JavaScript</a></p>
+                    <p><a href="comparativa.html" class="text-white text-decoration-none small">Guía Técnica</a></p>
+                </div>
+
+                <div class="col-md-3 col-lg-2 col-xl-2 mx-auto mt-3">
+                    <h5 class="text-uppercase mb-4 fw-bold text-primary">Recursos</h5>
+                    <p><i class="bi bi-file-earmark-pdf me-2"></i><span class="small">Manuales PDF</span></p>
+                    <p><i class="bi bi-folder-symlink me-2"></i><span class="small">Imágenes Locales</span></p>
+                    <p><i class="bi bi-github me-2"></i><span class="small">Repositorio</span></p>
+                </div>
+
+                <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mt-3">
+                    <h5 class="text-uppercase mb-4 fw-bold text-primary">Contacto</h5>
+                    <p class="small"><i class="bi bi-house-door-fill me-2"></i> Andres T.</p>
+                    <p class="small"><i class="bi bi-envelope-fill me-2"></i> aotintin@utpl.edu.ec</p>
+                    <p class="small"><i class="bi bi-telephone-fill me-2"></i> +593987729076</p>
+                </div>
+            </div>
+
+            <hr class="mb-4 mt-5 border-secondary">
+            <div class="row align-items-center">
+                <div class="col-md-7 col-lg-8">
+                    <p class="small text-secondary">
+                        Copyright &copy; 2026 Todos los derechos reservados por: 
+                        <a href="#" class="text-primary text-decoration-none fw-bold">Tecnologias Web</a>
+                    </p>
+                </div>
+                <div class="col-md-5 col-lg-4">
+                    <div class="text-center text-md-end">
+                        <ul class="list-unstyled list-inline">
+                            <li class="list-inline-item">
+                                <a href="https://www.facebook.com/login" class="btn-floating btn-sm text-white" style="font-size: 23px;">
+                                    <i class="bi bi-facebook"></i>
+                                </a>
+                            </li>
+                            <li class="list-inline-item">
+                                <a href="https://twitter.com/login" class="btn-floating btn-sm text-white" style="font-size: 23px;">
+                                    <i class="bi bi-twitter"></i>
+                                </a>
+                            </li>
+                            <li class="list-inline-item">
+                                <a href="https://www.linkedin.com/login" class="btn-floating btn-sm text-white" style="font-size: 23px;">
+                                    <i class="bi bi-linkedin"></i>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script de Bootstrap -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
